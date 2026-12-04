@@ -278,7 +278,8 @@
       transition: width 220ms var(--gf-ease-out);
     }
 
-    .gf-nav a:hover::after {
+    .gf-nav a:hover::after,
+    .gf-nav a.is-active::after {
       width: 100%;
     }
 
@@ -878,7 +879,7 @@
     <!-- ==================== HEADER ==================== -->
     <header class="gf-header" id="gfHeader">
       <div class="gf-container gf-header__inner">
-        <a href="#top" class="gf-brand" aria-label="Guzman Fine Carpentry">
+        <a href="index.html" class="gf-brand" aria-label="Guzman Fine Carpentry">
           <div class="gf-brand__mark" aria-hidden="true">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
               stroke-linecap="round" stroke-linejoin="round">
@@ -894,10 +895,10 @@
         </a>
 
         <nav class="gf-nav" aria-label="Main Navigation">
-          <a href="#services">Services</a>
-          <a href="#about">Craftsmanship</a>
-          <a href="#process">How It Works</a>
-          <a href="#reviews">Reviews</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">Craftsmanship</a>
+          <a href="process.html">How It Works</a>
+          <a href="reviews.html">Reviews</a>
         </nav>
 
         <a href="#quote" class="gf-btn gf-btn--accent gf-btn--sm">Request a Quote</a>

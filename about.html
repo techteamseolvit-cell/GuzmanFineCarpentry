@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Craftsmanship & Communication | Guzman Fine Carpentry</title>
+  <meta name="description" content="Meet Elvin and Guzman Fine Carpentry in Swampscott, MA: reliable communication, clean workspaces, and high-craft finish carpentry across Essex County.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body style="margin: 0; padding: 0;">
+
+  <style>
+    /* ==========================================================================
+       GUZMAN FINE CARPENTRY — MODERN ARCHITECTURAL REDESIGN
+       Exact Brand Palette: Terracotta #E66F38 · Charcoal #202124 · Slate #434343
+       Scoped under .gf-root for WordPress / Elementor compatibility.
+       ========================================================================== */
+    .gf-root {
+      --gf-accent: #e66f38;
+      --gf-accent-hover: #cc5a26;
+      --gf-accent-tint: rgba(230, 111, 56, 0.1);
+      --gf-ink: #202124;
+      --gf-ink-muted: #434343;
+      --gf-ink-subtle: #666666;
+      --gf-dark: #16171a;
+      --gf-bg: #ffffff;
+      --gf-surface: #f8f6f2;
+      --gf-border: rgba(32, 33, 36, 0.1);
+      --gf-radius-sm: 8px;
+      --gf-radius-md: 14px;
+      --gf-radius-lg: 20px;
+      --gf-font-head: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+      --gf-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --gf-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --gf-header-h: 72px;
+      font-family: var(--gf-font-body);
+      color: var(--gf-ink);
+      background: var(--gf-bg);
+      line-height: 1.65;
+      width: 100%;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .gf-root *,
+    .gf-root *::before,
+    .gf-root *::after {
+      box-sizing: border-box;
+    }
+
+    .gf-root a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .gf-root img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .gf-root h1,
+    .gf-root h2,
+    .gf-root h3,
+    .gf-root h4 {
+      font-family: var(--gf-font-head);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      margin: 0 0 0.5em;
+    }
+
+    .gf-root h1 {
+      font-size: clamp(2.25rem, 6vw, 3.85rem);
+      text-wrap: balance;
+    }
+
+    .gf-root h2 {
+      font-size: clamp(1.85rem, 4.2vw, 2.85rem);
+      text-wrap: balance;
+    }
+
+    .gf-root h3 {
+      font-size: 1.25rem;
+    }
+
+    .gf-root p {
+      margin: 0 0 1rem;
+    }
+
+    .gf-container {
+      width: min(1200px, 100% - 36px);
+      margin-inline: auto;
+    }
+
+    .gf-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--gf-font-head);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gf-accent);
+      margin-bottom: 0.85rem;
+    }
+
+    .gf-eyebrow::before {
+      content: "";
+      width: 20px;
+      height: 2px;
+      background: var(--gf-accent);
+      border-radius: 2px;
+    }
+
+    /* ---------------- BUTTONS ---------------- */
+    .gf-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0.85rem 1.7rem;
+      border-radius: var(--gf-radius-sm);
+      font-family: var(--gf-font-head);
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 180ms var(--gf-ease-out), box-shadow 180ms var(--gf-ease-out), background 180ms ease, color 180ms ease, border-color 180ms ease;
+    }
+
+    .gf-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px -8px rgba(32, 33, 36, 0.22);
+    }
+
+    .gf-btn:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    .gf-btn--accent {
+      background: var(--gf-accent);
+      color: #ffffff !important;
+    }
+
+    .gf-btn--accent:hover {
+      background: var(--gf-accent-hover);
+    }
+
+    .gf-btn--outline {
+      border-color: rgba(32, 33, 36, 0.22);
+      color: var(--gf-ink) !important;
+      background: #ffffff;
+    }
+
+    .gf-btn--outline:hover {
+      border-color: var(--gf-ink);
+      background: var(--gf-surface);
+    }
+
+    .gf-btn--outline-light {
+      border-color: rgba(255, 255, 255, 0.45);
+      color: #ffffff !important;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(8px);
+    }
+
+    .gf-btn--outline-light:hover {
+      background: #ffffff;
+      color: var(--gf-ink) !important;
+    }
+
+    .gf-btn--sm {
+      min-height: 42px;
+      padding: 0.65rem 1.25rem;
+      font-size: 0.78rem;
+    }
+
+    .gf-btn--block {
+      width: 100%;
+    }
+
+    /* ---------------- HEADER ---------------- */
+    .gf-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--gf-border);
+      transition: box-shadow 220ms ease, background 220ms ease;
+    }
+
+    .gf-header.is-scrolled {
+      background: rgba(255, 255, 255, 0.98);
+      box-shadow: 0 8px 28px -10px rgba(32, 33, 36, 0.14);
+    }
+
+    .gf-header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: var(--gf-header-h);
+      gap: 1rem;
+    }
+
+    .gf-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      flex-shrink: 0;
+    }
+
+    .gf-brand__mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--gf-dark);
+      color: var(--gf-accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .gf-brand__name {
+      font-family: var(--gf-font-head);
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--gf-ink);
+      line-height: 1.1;
+    }
+
+    .gf-brand__sub {
+      display: block;
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gf-accent);
+      margin-top: 2px;
+    }
+
+    .gf-nav {
+      display: none;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .gf-nav a {
+      font-family: var(--gf-font-head);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--gf-ink);
+      position: relative;
+      padding: 4px 0;
+    }
+
+    .gf-nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--gf-accent);
+      transition: width 220ms var(--gf-ease-out);
+    }
+
+    .gf-nav a:hover::after,
+    .gf-nav a.is-active::after {
+      width: 100%;
+    }
+
+    /* ---------------- HERO ---------------- */
+    .gf-hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background: var(--gf-dark);
+      color: #ffffff;
+      padding: 4.5rem 0 4rem;
+      min-height: min(84vh, 740px);
+      display: flex;
+      align-items: center;
+    }
+
+    .gf-hero__bg {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background-image: url('./assets/img/hero-carpentry.jpg');
+      background-size: cover;
+      background-position: center;
+      animation: gfKenBurns 22s ease-in-out infinite alternate;
+    }
+
+    @keyframes gfKenBurns {
+      from { transform: scale(1); }
+      to { transform: scale(1.07); }
+    }
+
+    .gf-hero__overlay {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(60% 60% at 85% 20%, rgba(230, 111, 56, 0.16), transparent 65%),
+        linear-gradient(90deg, rgba(22, 23, 26, 0.93) 0%, rgba(22, 23, 26, 0.8) 52%, rgba(22, 23, 26, 0.35) 100%);
+    }
+
+    .gf-hero__copy {
+      max-width: 42rem;
+    }
+
+    .gf-hero__copy > * {
+      opacity: 0;
+      transform: translateY(18px);
+      animation: gfHeroEnter 700ms var(--gf-ease-out) forwards;
+    }
+
+    .gf-hero__copy > *:nth-child(1) { animation-delay: 80ms; }
+    .gf-hero__copy > *:nth-child(2) { animation-delay: 160ms; }
+    .gf-hero__copy > *:nth-child(3) { animation-delay: 240ms; }
+    .gf-hero__copy > *:nth-child(4) { animation-delay: 320ms; }
+    .gf-hero__copy > *:nth-child(5) { animation-delay: 400ms; }
+
+    @keyframes gfHeroEnter {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .gf-hero h1 span {
+      color: var(--gf-accent);
+    }
+
+    .gf-hero__lead {
+      font-size: 1.08rem;
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 34rem;
+      margin-bottom: 1.65rem;
+    }
+
+    .gf-hero__points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      margin: 0 0 2rem;
+      padding: 0;
+      list-style: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.94);
+    }
+
+    .gf-hero__points li {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .gf-hero__points li::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gf-accent);
+      box-shadow: 0 0 0 4px rgba(230, 111, 56, 0.25);
+    }
+
+    .gf-hero__actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    /* ---------------- TRUST RIBBON ---------------- */
+    .gf-ribbon {
+      background: var(--gf-accent);
+      color: #ffffff;
+    }
+
+    .gf-ribbon__grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gf-ribbon__item {
+      padding: 1.35rem 1rem;
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      border-left: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .gf-ribbon__item:nth-child(odd) {
+      border-left: 0;
+    }
+
+    .gf-ribbon__item:nth-child(-n+2) {
+      border-top: 0;
+    }
+
+    .gf-ribbon__item strong {
+      font-family: var(--gf-font-head);
+      font-size: 1.25rem;
+      display: block;
+    }
+
+    .gf-ribbon__item span {
+      font-size: 0.84rem;
+      opacity: 0.92;
+    }
+
+    /* ---------------- SECTIONS & SCROLL REVEAL ---------------- */
+    .gf-section {
+      padding: 4.5rem 0;
+    }
+
+    .gf-section--alt {
+      background: var(--gf-surface);
+    }
+
+    .gf-section--dark {
+      background: var(--gf-dark);
+      color: #ffffff;
+    }
+
+    .gf-section__head {
+      max-width: 42rem;
+      margin-bottom: 2.75rem;
+    }
+
+    .gf-section__head--center {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .gf-section__head--center .gf-eyebrow {
+      justify-content: center;
+    }
+
+    .gf-section__sub {
+      color: var(--gf-ink-muted);
+      font-size: 1.02rem;
+      margin: 0;
+    }
+
+    .gf-section--dark .gf-section__sub {
+      color: rgba(255, 255, 255, 0.76);
+    }
+
+    .gf-reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 600ms var(--gf-ease-out), transform 600ms var(--gf-ease-out);
+    }
+
+    .gf-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @supports ((animation-timeline: view()) and (animation-range: entry)) {
+      @media (prefers-reduced-motion: no-preference) {
+        .gf-reveal {
+          opacity: 1;
+          transform: none;
+          animation: gfScrollReveal linear both;
+          animation-timeline: view();
+          animation-range: entry 0% entry 32%;
+        }
+
+        @keyframes gfScrollReveal {
+          from {
+            opacity: 0;
+            transform: translateY(24px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+      }
+    }
+
+    /* ---------------- SERVICES ---------------- */
+    .gf-services {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.4rem;
+    }
+
+    .gf-card {
+      background: #ffffff;
+      border: 1px solid var(--gf-border);
+      border-radius: var(--gf-radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 240ms var(--gf-ease-out), box-shadow 240ms var(--gf-ease-out);
+    }
+
+    .gf-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px -16px rgba(32, 33, 36, 0.16);
+    }
+
+    .gf-card__media {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .gf-card__media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 420ms var(--gf-ease-out);
+    }
+
+    .gf-card:hover .gf-card__media img {
+      transform: scale(1.05);
+    }
+
+    .gf-card__tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(22, 23, 26, 0.85);
+      backdrop-filter: blur(8px);
+      color: var(--gf-accent);
+      font-family: var(--gf-font-head);
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+
+    .gf-card__body {
+      padding: 1.5rem;
+    }
+
+    .gf-card__body p {
+      color: var(--gf-ink-muted);
+      font-size: 0.94rem;
+      margin: 0;
+    }
+
+    /* ---------------- ABOUT SPLIT ---------------- */
+    .gf-split {
+      display: grid;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .gf-about-box {
+      background: #ffffff;
+      border: 1px solid var(--gf-border);
+      border-left: 4px solid var(--gf-accent);
+      border-radius: var(--gf-radius-md);
+      padding: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    /* ---------------- 3-STEP PROCESS ---------------- */
+    .gf-steps {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .gf-step {
+      padding: 1.85rem;
+      border-radius: var(--gf-radius-md);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      transition: background 200ms ease, transform 200ms var(--gf-ease-out);
+    }
+
+    .gf-step:hover {
+      background: rgba(255, 255, 255, 0.08);
+      transform: translateY(-3px);
+    }
+
+    .gf-step__num {
+      font-family: var(--gf-font-head);
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: var(--gf-accent);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    .gf-step p {
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 0.94rem;
+      margin: 0;
+    }
+
+    /* ---------------- INTERACTIVE REVIEWS ---------------- */
+    .gf-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2rem;
+    }
+
+    .gf-filter-btn {
+      padding: 0.5rem 1.1rem;
+      border-radius: 999px;
+      border: 1px solid var(--gf-border);
+      background: #ffffff;
+      color: var(--gf-ink);
+      font-family: var(--gf-font-head);
+      font-weight: 600;
+      font-size: 0.84rem;
+      cursor: pointer;
+      transition: background 180ms ease, color 180ms ease, border-color 180ms ease;
+    }
+
+    .gf-filter-btn.is-active {
+      background: var(--gf-accent);
+      color: #ffffff;
+      border-color: var(--gf-accent);
+    }
+
+    .gf-reviews {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .gf-review {
+      background: #ffffff;
+      border: 1px solid var(--gf-border);
+      border-radius: var(--gf-radius-md);
+      padding: 1.6rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .gf-review.is-hidden {
+      display: none;
+    }
+
+    .gf-review__stars {
+      color: var(--gf-accent);
+      font-size: 1rem;
+      letter-spacing: 2px;
+      margin-bottom: 0.5rem;
+    }
+
+    .gf-review__quote {
+      color: var(--gf-ink-muted);
+      font-size: 0.94rem;
+      margin: 0;
+    }
+
+    .gf-review__author {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.84rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--gf-border);
+    }
+
+    .gf-review__source {
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--gf-accent-tint);
+      color: var(--gf-accent-hover);
+      font-weight: 700;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+    }
+
+    /* ---------------- QUOTE FORM ---------------- */
+    .gf-form-card {
+      background: #ffffff;
+      border: 1px solid var(--gf-border);
+      border-top: 4px solid var(--gf-accent);
+      border-radius: var(--gf-radius-lg);
+      padding: 2rem;
+      box-shadow: 0 24px 48px -18px rgba(32, 33, 36, 0.14);
+    }
+
+    .gf-form {
+      display: grid;
+      gap: 0.9rem;
+      margin-top: 1.25rem;
+    }
+
+    .gf-form-row {
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .gf-form input,
+    .gf-form select,
+    .gf-form textarea {
+      width: 100%;
+      padding: 0.82rem 0.95rem;
+      font: inherit;
+      font-size: 0.95rem;
+      border: 1px solid rgba(32, 33, 36, 0.18);
+      border-radius: var(--gf-radius-sm);
+      background: #fafafa;
+      color: var(--gf-ink);
+    }
+
+    .gf-form input:focus,
+    .gf-form select:focus,
+    .gf-form textarea:focus {
+      outline: 2px solid var(--gf-accent);
+      border-color: transparent;
+      background: #ffffff;
+    }
+
+    .gf-form textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .gf-form__status {
+      padding: 0.9rem 1rem;
+      border-radius: var(--gf-radius-sm);
+      background: var(--gf-accent-tint);
+      border: 1px solid rgba(230, 111, 56, 0.35);
+      color: var(--gf-ink);
+      font-size: 0.9rem;
+    }
+
+    /* ---------------- FOOTER ---------------- */
+    .gf-footer {
+      background: var(--gf-dark);
+      color: rgba(255, 255, 255, 0.8);
+      padding: 3.5rem 0 5.5rem;
+    }
+
+    .gf-footer__grid {
+      display: grid;
+      gap: 2rem;
+    }
+
+    .gf-footer h4 {
+      color: var(--gf-accent);
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 0.85rem;
+    }
+
+    .gf-footer__links {
+      display: grid;
+      gap: 0.5rem;
+      font-size: 0.92rem;
+    }
+
+    .gf-footer__links a:hover {
+      color: var(--gf-accent);
+    }
+
+    .gf-footer__bottom {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.56);
+    }
+
+    .gf-mobile-bar {
+      position: fixed;
+      inset: auto 0 0 0;
+      z-index: 95;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--gf-border);
+      padding: 0.65rem 14px;
+    }
+
+    @media (min-width: 640px) {
+      .gf-hero__actions {
+        flex-direction: row;
+      }
+
+      .gf-ribbon__grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .gf-ribbon__item {
+        border-top: 0 !important;
+        border-left: 1px solid rgba(255, 255, 255, 0.22) !important;
+      }
+
+      .gf-ribbon__item:first-child {
+        border-left: 0 !important;
+      }
+
+      .gf-services,
+      .gf-reviews,
+      .gf-form-row {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gf-footer__grid {
+        grid-template-columns: 1.4fr 1fr 1fr;
+      }
+
+      .gf-footer__bottom {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+
+      .gf-mobile-bar {
+        display: none;
+      }
+
+      .gf-footer {
+        padding-bottom: 3rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .gf-nav {
+        display: flex;
+      }
+
+      .gf-services,
+      .gf-steps,
+      .gf-reviews {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .gf-split {
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .gf-hero__bg,
+      .gf-hero__copy > * {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+
+      .gf-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+
+  <div class="gf-root">
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="gf-header" id="gfHeader">
+      <div class="gf-container gf-header__inner">
+        <a href="index.html" class="gf-brand" aria-label="Guzman Fine Carpentry">
+          <div class="gf-brand__mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 20h18" />
+              <path d="M6 20V8l6-4 6 4v12" />
+              <path d="M10 20v-6h4v6" />
+            </svg>
+          </div>
+          <div>
+            <span class="gf-brand__name">Guzman</span>
+            <span class="gf-brand__sub">Fine Carpentry</span>
+          </div>
+        </a>
+
+        <nav class="gf-nav" aria-label="Main Navigation">
+          <a href="services.html">Services</a>
+          <a href="about.html" class="is-active" aria-current="page">Craftsmanship</a>
+          <a href="process.html">How It Works</a>
+          <a href="reviews.html">Reviews</a>
+        </nav>
+
+        <a href="#quote" class="gf-btn gf-btn--accent gf-btn--sm">Request a Quote</a>
+      </div>
+    </header>
+
+    <main id="top">
+      
+      <section class="gf-hero" style="min-height: 50vh; padding: 4rem 0 3.5rem;">
+        <div class="gf-hero__bg" style="background-image: url('./assets/img/service-doors-trim.jpg');" aria-hidden="true"></div>
+        <div class="gf-hero__overlay"></div>
+        <div class="gf-container">
+          <div class="gf-hero__copy">
+            <div class="gf-eyebrow">Craftsmanship &amp; Communication</div>
+            <h1>You Don't Have to <span>Hunt Us Down</span>.</h1>
+            <p class="gf-hero__lead">
+              Based in Swampscott, MA, Elvin and the Guzman Fine Carpentry team deliver prompt communication and meticulous interior craftsmanship.
+            </p>
+            <div class="gf-hero__actions">
+              <a href="#quote" class="gf-btn gf-btn--accent">Request Online Quote</a>
+              <a href="services.html" class="gf-btn gf-btn--outline-light">Explore Services</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <section class="gf-ribbon">
+        <div class="gf-container gf-ribbon__grid">
+          <div class="gf-ribbon__item">
+            <strong>North Shore, MA</strong>
+            <span>Swampscott &amp; Essex County</span>
+          </div>
+          <div class="gf-ribbon__item">
+            <strong>Online Quoting</strong>
+            <span>Fast, No Extra Meetings</span>
+          </div>
+          <div class="gf-ribbon__item">
+            <strong>2–3 Weeks</strong>
+            <span>Typical Project Turnaround</span>
+          </div>
+          <div class="gf-ribbon__item">
+            <strong>5-Star Rated</strong>
+            <span>Google, Yelp &amp; Facebook</span>
+          </div>
+        </div>
+      </section>
+      <section class="gf-section">
+        <div class="gf-container gf-split">
+          <div class="gf-reveal">
+            <div class="gf-eyebrow">Our Story</div>
+            <h2>Not Your Typical Contractor.</h2>
+            <p class="gf-section__sub">
+              Hi, I'm Elvin, owner of Guzman Fine Carpentry in Swampscott, Massachusetts. We offer Home Services across the North Shore and Essex County after seeing a huge demand for reliable, higher-quality small home repairs.
+            </p>
+            <div class="gf-about-box">
+              <p style="margin: 0; font-size: 0.95rem; color: var(--gf-ink);">
+                <strong>Clear Expectations:</strong> We go the extra mile so you understand the what, why, and when of every job—treating your home as if it were our own.
+              </p>
+            </div>
+          </div>
+          <div class="gf-reveal">
+            <div style="background: #ffffff; border: 1px solid var(--gf-border); border-radius: var(--gf-radius-lg); padding: 2rem;">
+              <div style="color: var(--gf-accent); font-size: 1.15rem; letter-spacing: 3px; margin-bottom: 0.75rem;">★★★★★</div>
+              <p style="font-size: 1.05rem; font-weight: 500; color: var(--gf-ink); margin-bottom: 1rem;">
+                "...Elvin was on time, pleasant to work with and did an outstanding job. He was neat, leaving the work space clean after the job. He was very professional and open to questions."
+              </p>
+              <strong style="font-family: var(--gf-font-head); font-size: 0.9rem; color: var(--gf-accent-hover);">
+                — Dino C., North Shore Homeowner
+              </strong>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ==================== SERVICES ==================== -->
+      <section class="gf-section" id="services">
+        <div class="gf-container">
+          <div class="gf-section__head gf-reveal">
+            <div class="gf-eyebrow">What We Do</div>
+            <h2>Specializing in Interior Home Repair &amp; Finish Carpentry</h2>
+            <p class="gf-section__sub">
+              The small-to-midsize projects other contractors ignore—executed with custom cabinetry precision.
+            </p>
+          </div>
+
+          <div class="gf-services">
+            <article class="gf-card gf-reveal">
+              <div class="gf-card__media">
+                <img src="./assets/img/service-builtins.jpg" alt="Custom built-in cabinetry and mudroom carpentry" loading="lazy">
+                <span class="gf-card__tag">Custom Millwork</span>
+              </div>
+              <div class="gf-card__body">
+                <h3>Built-Ins, Shelving &amp; Cabinetry</h3>
+                <p>Custom mudroom benches, closet enclosures, bathroom built-ins, and high-end millwork installation.</p>
+              </div>
+            </article>
+
+            <article class="gf-card gf-reveal">
+              <div class="gf-card__media">
+                <img src="./assets/img/service-doors-trim.jpg" alt="Interior door, casing, and finish trim repair" loading="lazy">
+                <span class="gf-card__tag">Doors &amp; Trim</span>
+              </div>
+              <div class="gf-card__body">
+                <h3>Door, Frame &amp; Trim Repair</h3>
+                <p>Entry and storm door alignment, rotted frame vinyl/wood replacement, thresholds, weather stripping, and crisp casing.</p>
+              </div>
+            </article>
+
+            <article class="gf-card gf-reveal">
+              <div class="gf-card__media">
+                <img src="./assets/img/service-remodel.jpg" alt="Laundry room and interior remodeling" loading="lazy">
+                <span class="gf-card__tag">Small Remodels</span>
+              </div>
+              <div class="gf-card__body">
+                <h3>Interior Remodels &amp; Punch Lists</h3>
+                <p>Laundry/utility room makeovers, kitchen &amp; bath updates, drywall replacement, and finish painting.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- ==================== ONLINE QUOTE SECTION ==================== -->
+      <section class="gf-section gf-section--alt" id="quote">
+        <div class="gf-container gf-split">
+          <div class="gf-reveal">
+            <div class="gf-eyebrow">Online Estimate</div>
+            <h2>Ready to Check Off Your Punch List?</h2>
+            <p class="gf-section__sub">
+              Send us your project details below. Because we quote online, include your town, what needs repair or
+              building, and any key dimensions so we can get your estimate back promptly.
+            </p>
+          </div>
+
+          <div class="gf-form-card gf-reveal">
+            <h3 style="margin: 0 0 0.25rem;">Request a Quote</h3>
+            <p style="margin: 0; font-size: 0.9rem; color: var(--gf-ink-muted);">
+              Serving Swampscott, Marblehead, Salem, Beverly, Danvers &amp; North Shore, MA.
+            </p>
+            <form class="gf-form" id="gfQuoteForm">
+              <div class="gf-form-row">
+                <input type="text" name="name" placeholder="Full Name*" required>
+                <input type="email" name="email" placeholder="Email Address*" required>
+              </div>
+              <div class="gf-form-row">
+                <input type="text" name="town" placeholder="Town / City (e.g. Marblehead, MA)*" required>
+                <select name="service">
+                  <option value="Built-Ins &amp; Cabinetry">Built-Ins &amp; Cabinetry</option>
+                  <option value="Door &amp; Trim Repair">Door &amp; Trim Repair</option>
+                  <option value="Small Interior Remodel">Small Interior Remodel</option>
+                  <option value="Drywall &amp; Punch List">Drywall &amp; Punch List</option>
+                </select>
+              </div>
+              <textarea name="details" placeholder="Describe your repair or carpentry project, approximate dimensions, and preferred timing..." required></textarea>
+              <button type="submit" class="gf-btn gf-btn--accent gf-btn--block">Submit Quote Request</button>
+              <div class="gf-form__status" id="gfFormStatus" hidden></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="gf-footer">
+      <div class="gf-container">
+        <div class="gf-footer__grid">
+          <div>
+            <div style="font-family: var(--gf-font-head); font-weight: 700; font-size: 1.2rem; color: #ffffff; margin-bottom: 0.5rem;">
+              Guzman Fine Carpentry
+            </div>
+            <p style="max-width: 22rem; font-size: 0.9rem; color: rgba(255,255,255,0.68);">
+              Finish carpentry, interior home repairs, custom built-ins, and small remodel projects across
+              Massachusetts' North Shore.
+            </p>
+          </div>
+
+          <div>
+            <h4>Service Areas</h4>
+            <div class="gf-footer__links">
+              <span>Swampscott · Marblehead</span>
+              <span>Salem · Beverly</span>
+              <span>Danvers · Peabody · Essex County</span>
+            </div>
+          </div>
+
+          <div>
+            <h4>Connect</h4>
+            <div class="gf-footer__links">
+              <a href="#quote">Request an Online Quote</a>
+              <a href="https://www.youtube.com/channel/UCDUs6mhMR9hD7zOm98YIQ6Q/featured" target="_blank" rel="noopener">YouTube Channel</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="gf-footer__bottom">
+          <div>&copy; 2026 Guzman Fine Carpentry. All rights reserved.</div>
+          <div>Swampscott, MA · North Shore Interior Repairs &amp; Finish Carpentry</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==================== MOBILE FLOATING BAR ==================== -->
+    <div class="gf-mobile-bar">
+      <a href="#quote" class="gf-btn gf-btn--accent gf-btn--block gf-btn--sm">Request Online Quote</a>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var header = document.getElementById("gfHeader");
+      if (header) {
+        var onScroll = function () {
+          header.classList.toggle("is-scrolled", window.scrollY > 24);
+        };
+        window.addEventListener("scroll", onScroll, { passive: true });
+        onScroll();
+      }
+
+      var filterBtns = document.querySelectorAll(".gf-filter-btn");
+      var reviews = document.querySelectorAll(".gf-review");
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var target = btn.getAttribute("data-rfilter");
+          filterBtns.forEach(function (b) { b.classList.remove("is-active"); });
+          btn.classList.add("is-active");
+          reviews.forEach(function (card) {
+            var show = target === "all" || card.getAttribute("data-source") === target;
+            card.classList.toggle("is-hidden", !show);
+          });
+        });
+      });
+
+      if (!CSS.supports("(animation-timeline: view()) and (animation-range: entry)")) {
+        var reveals = document.querySelectorAll(".gf-reveal");
+        if ("IntersectionObserver" in window) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                io.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.12 });
+          reveals.forEach(function (el) { io.observe(el); });
+        } else {
+          reveals.forEach(function (el) { el.classList.add("is-visible"); });
+        }
+      }
+
+      var form = document.getElementById("gfQuoteForm");
+      var status = document.getElementById("gfFormStatus");
+      if (form && status) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var data = new FormData(form);
+          var name = (data.get("name") || "").toString().trim();
+          status.innerHTML = "<strong>Thank you" + (name ? ", " + name : "") + "!</strong> Your request for <strong>" + (data.get("service") || "your project") + "</strong> has been prepared. Connect this form to your WordPress/GHL endpoint to receive inquiries directly.";
+          status.hidden = false;
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+</body>
+
+</html>
+
