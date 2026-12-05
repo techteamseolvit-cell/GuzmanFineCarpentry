@@ -799,6 +799,65 @@
       padding: 0.65rem 14px;
     }
 
+    
+    .gf-menu-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      border: 1px solid var(--gf-border);
+      background: #ffffff;
+      color: var(--gf-ink);
+      cursor: pointer;
+      flex-shrink: 0;
+      padding: 0;
+    }
+
+    .gf-menu-btn svg {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      fill: none;
+    }
+
+    .gf-mobile-nav {
+      display: none;
+      background: #ffffff;
+      border-top: 1px solid var(--gf-border);
+      padding: 1rem 18px 1.25rem;
+      gap: 0.25rem;
+      box-shadow: 0 16px 32px -12px rgba(0, 0, 0, 0.14);
+    }
+
+    .gf-mobile-nav.is-open {
+      display: grid;
+    }
+
+    .gf-mobile-nav a:not(.gf-btn) {
+      font-family: var(--gf-font-head);
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.7rem 0.25rem;
+      border-bottom: 1px solid var(--gf-border);
+      color: var(--gf-ink);
+    }
+
+    .gf-mobile-nav a.gf-btn {
+      margin-top: 0.75rem;
+    }
+
+    @media (max-width: 639px) {
+      .gf-logo img {
+        height: 34px;
+      }
+
+      .gf-header .gf-btn {
+        display: none;
+      }
+    }
+
     @media (min-width: 640px) {
       .gf-hero__actions {
         flex-direction: row;
@@ -842,6 +901,12 @@
     }
 
     @media (min-width: 1024px) {
+
+      .gf-menu-btn,
+      .gf-mobile-nav {
+        display: none !important;
+      }
+
       .gf-nav {
         display: flex;
       }
@@ -902,7 +967,22 @@
         </nav>
 
         <a href="#quote" class="gf-btn gf-btn--accent gf-btn--sm">Request a Quote</a>
+              <button type="button" class="gf-menu-btn" id="gfMenuBtn" aria-label="Open Menu" aria-expanded="false" aria-controls="gfMobileNav">
+          <svg viewBox="0 0 24 24" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
       </div>
+      <nav class="gf-mobile-nav" id="gfMobileNav" aria-label="Mobile Navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">Craftsmanship</a>
+        <a href="process.html">How It Works</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="#quote" class="gf-btn gf-btn--accent gf-btn--block gf-btn--sm">Request a Quote</a>
+      </nav>
     </header>
 
     <main id="top">
@@ -1256,6 +1336,22 @@
 
   <script>
     (function () {
+
+      var menuBtn = document.getElementById("gfMenuBtn");
+      var mobileNav = document.getElementById("gfMobileNav");
+      if (menuBtn && mobileNav) {
+        menuBtn.addEventListener("click", function () {
+          var open = mobileNav.classList.toggle("is-open");
+          menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+        mobileNav.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            mobileNav.classList.remove("is-open");
+            menuBtn.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
       var header = document.getElementById("gfHeader");
       if (header) {
         var onScroll = function () {
